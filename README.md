@@ -56,4 +56,28 @@ Aplicación móvil desarrollada con **Flutter y Dart** para limpiar y organizar 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### DevOps, Testing y Herramientas
-![Docker](
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## 🎯 Enfoque actual
+
+- Evolución y puesta en producción de **Klasifika** (arquitecturas orientadas a eventos, cumplimiento RGPD y optimización en móvil).
+- Metodologías de **Spec-Driven Development** integrando herramientas de IA con control de calidad y testing.
+- Búsqueda activa de oportunidades como **Desarrollador Full-Stack o Backend** (presencial en Galicia o en remoto).
+
+---
+
+## 📫 Contacto
+
+- **LinkedIn:** [linkedin.com/in/jorgegarciafreire](https://linkedin.com/in/jorgegarciafreire)
+- **GitHub:** [github.com/JorgeBueu](https://github.com/JorgeBueu)
+- **Email:** [freirebueu@gmail.com](mailto:freirebueu@gmail.com)
+
+---
+
+⭐ Gracias por visitar mi perfil
